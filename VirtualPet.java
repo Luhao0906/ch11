@@ -21,14 +21,31 @@ public class VirtualPet{
 		return happiness;
 	}
 	public void feed(){
-		if (hunger >= 3) hunger-=3;
-		else hunger = hunger;
+		hunger-=3;
+		if (hunger <= 0) hunger=0; 
+		if (hunger >= 10) hunger = 10;
 	}
 	public void play(){
-		if (hunger <= 9 || happiness <= 8){
+		if (hunger <= 9){
 			hunger += 1;
+		}
+		if (happiness <= 8){
 			happiness += 2;
 		}
+		if (hunger >= 10) hunger = 10;
 	}
+	public boolean isHappy(){
+		if (happiness>=7 && hunger<=4){
+			return true;
+		}
+		else{
+			return false;
+		}
+			
+	}
+	public String toString(){
+		return "Mochi" + "(" + "hunger:" + hunger + ", " + "happiness:" + happiness + ")";
+	}
+	
 		
 }
