@@ -29,10 +29,10 @@ public class VirtualPet{
 		if (hunger <= 9){
 			hunger += 1;
 		}
-		if (happiness <= 8){
+		if (happiness <= 10){
 			happiness += 2;
 		}
-		if (hunger >= 10) hunger = 10;
+		if (happiness >= 10) happiness = 10;
 	}
 	public boolean isHappy(){
 		if (happiness>=7 && hunger<=4){
